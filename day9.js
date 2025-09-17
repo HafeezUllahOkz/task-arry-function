@@ -1,5 +1,3 @@
-
-
 const eventSection = document.createElement("div");
 eventSection.id = "event-section";
 eventSection.style.marginTop = "30px";
@@ -22,9 +20,6 @@ function showMessage(msg) {
 }
 
 // --- onload ---
-window.onload = function () {
-  alert("Page has finished loading (onload event)");
-};
 
 // --- onclick ---
 const clickBtn = document.createElement("button");
@@ -67,7 +62,7 @@ form.innerHTML = `<input type="text" placeholder="Enter name">
 form.onsubmit = function (event) {
   event.preventDefault(); // stops page reload
   showMessage("Form was submitted!");
-   alert("OnSubmit event triggered");
+  alert("OnSubmit event triggered");
 };
 eventContainer.appendChild(form);
 
